@@ -7,6 +7,7 @@ export type CreateProductInput = {
     barcode?: string | null;
     imageUrl: string;
     stock: number;
+    minStock?: number;
     brandId?: number | null;
     providerId?: number | null;
     categoryId: number;
@@ -24,6 +25,7 @@ export type UpdateProductInput = {
     barcode?: string | null;
     imageUrl?: string;
     stock?: number;
+    minStock?: number;
     brandId?: number | null;
     providerId?: number | null;
     categoryId?: number;
