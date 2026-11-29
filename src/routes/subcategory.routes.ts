@@ -4,9 +4,13 @@
  *
 // src/routes/subcategory.routes.ts
 import { Router } from "express";
+import { verifyToken } from "../middlewares/auth.middleware";
 import * as subCategoryController from "../controllers/subcategory.controller";
 
 const router = Router();
+
+// Todo este módulo es del gestor: requiere sesión iniciada
+router.use(verifyToken);
 
 router.get("/", subCategoryController.getSubCategories);
 router.get("/:id", subCategoryController.getSubCategory);
